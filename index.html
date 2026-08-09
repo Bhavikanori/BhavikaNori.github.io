@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavika Nori | Cybersecurity Portfolio</title>
+
+```
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #0b1120;
+        color: #e5e7eb;
+        line-height: 1.6;
+    }
+
+    nav {
+        position: sticky;
+        top: 0;
+        background: #111827;
+        padding: 18px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #1f2937;
+    }
+
+    nav h2 {
+        color: #38bdf8;
+    }
+
+    nav a {
+        color: #e5e7eb;
+        text-decoration: none;
+        margin-left: 25px;
+    }
+
+    nav a:hover {
+        color: #38bdf8;
+    }
+
+    .hero {
+        min-height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+        margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+        color: #38bdf8;
+    }
+
+    .hero h3 {
+        color: #94a3b8;
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        max-width: 650px;
+        margin: auto;
+        color: #cbd5e1;
+    }
+
+    .buttons {
+        margin-top: 30px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 12px 22px;
+        margin: 8px;
+        border-radius: 8px;
+        text-decoration: none;
+        border: 1px solid #38bdf8;
+        color: #38bdf8;
+    }
+
+    .btn:hover {
+        background: #38bdf8;
+        color: #0b1120;
+    }
+
+    section {
+        padding: 80px 8%;
+    }
+
+    section h2 {
+        text-align: center;
+        color: #38bdf8;
+        margin-bottom: 40px;
+        font-size: 32px;
+    }
+
+    .about {
+        max-width: 850px;
+        margin: auto;
+        text-align: center;
+        color: #cbd5e1;
+    }
+
+    .skills {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .card {
+        background: #111827;
+        border: 1px solid #1f2937;
+        padding: 25px;
+        border-radius: 12px;
+    }
+
+    .card h3 {
+        color: #38bdf8;
+        margin-bottom: 12px;
+    }
+
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .project {
+        background: #111827;
+        padding: 25px;
+        border-radius: 12px;
+        border: 1px solid #1f2937;
+    }
+
+    .project h3 {
+        color: #38bdf8;
+        margin-bottom: 12px;
+    }
+
+    .project a {
+        display: inline-block;
+        margin-top: 15px;
+        color: #38bdf8;
+        text-decoration: none;
+    }
+
+    .contact {
+        text-align: center;
+    }
+
+    .contact a {
+        color: #38bdf8;
+        text-decoration: none;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        background: #111827;
+        color: #94a3b8;
+        border-top: 1px solid #1f2937;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+```
+<nav>
+    <h2>Bhavika Nori</h2>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div>
+        <h1>Hi, I'm <span>Bhavika</span> 👋</h1>
+
+        <h3>Aspiring SOC Analyst | Blue Team & DFIR Enthusiast</h3>
+
+        <p>
+            B.Tech student passionate about cybersecurity,
+            threat detection, SOC operations, incident response,
+            threat intelligence and digital forensics.
+        </p>
+
+        <div class="buttons">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn" href="https://github.com/Bhavikanori" target="_blank">
+                GitHub
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>🛡️ About Me</h2>
+
+    <div class="about">
+        <p>
+            I'm currently building hands-on cybersecurity projects
+            focused on SOC operations, threat detection, incident
+            response and digital forensics.
+        </p>
+
+        <br>
+
+        <p>
+            My goal is to start my career as a SOC Analyst and
+            gradually specialize in Digital Forensics and Incident
+            Response (DFIR).
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>💻 Skills</h2>
+
+    <div class="skills">
+
+        <div class="card">
+            <h3>🛡️ Cybersecurity</h3>
+            <p>
+                SOC Operations<br>
+                Threat Detection<br>
+                Incident Response<br>
+                Threat Intelligence<br>
+                IOC Analysis
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔎 Security Tools</h3>
+            <p>
+                Wazuh<br>
+                Elastic<br>
+                Sigma<br>
+                Plaso<br>
+                MITRE ATT&CK
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🐍 Programming</h3>
+            <p>
+                Python<br>
+                SQL<br>
+                Bash
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Development</h3>
+            <p>
+                Flask<br>
+                HTML<br>
+                CSS<br>
+                REST APIs
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>🚀 Projects</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <h3>🛡️ Cyber Threat Intelligence Dashboard</h3>
+
+            <p>
+                SOC-style dashboard for collecting, processing and
+                monitoring Indicators of Compromise from threat
+                intelligence sources.
+            </p>
+
+            <a href="https://github.com/Bhavikanori" target="_blank">
+                View on GitHub →
+            </a>
+        </div>
+
+        <div class="project">
+            <h3>🚨 SOC Detection & Response Lab</h3>
+
+            <p>
+                Hands-on SOC environment focused on security
+                monitoring, log analysis, detection rules and
+                incident investigation.
+            </p>
+
+            <a href="https://github.com/Bhavikanori" target="_blank">
+                View on GitHub →
+            </a>
+        </div>
+
+        <div class="project">
+            <h3>🔎 DFIR Investigation Lab</h3>
+
+            <p>
+                Digital forensics investigation environment focused
+                on forensic artifacts, timeline analysis and
+                incident reconstruction.
+            </p>
+
+            <a href="https://github.com/Bhavikanori" target="_blank">
+                View on GitHub →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>📬 Contact</h2>
+
+    <div class="contact">
+        <p>
+            GitHub:
+            <a href="https://github.com/Bhavikanori" target="_blank">
+                github.com/Bhavikanori
+            </a>
+        </p>
+
+        <br>
+
+        <p>
+            Open to cybersecurity opportunities,
+            collaborations and learning opportunities.
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Bhavika Nori | Cybersecurity Portfolio
+</footer>
+```
+
+</body>
+</html>
