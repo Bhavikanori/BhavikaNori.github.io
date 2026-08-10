@@ -32,14 +32,14 @@
             padding: 30px 0 60px;
         }
 
-        /* Navigation */
+        /* NAVIGATION */
 
         nav {
             position: sticky;
             top: 0;
             z-index: 1000;
 
-            background: rgba(13, 17, 23, 0.95);
+            background: rgba(13, 17, 23, 0.96);
             border-bottom: 1px solid #30363d;
 
             padding: 15px 5%;
@@ -62,7 +62,7 @@
         nav a {
             color: #e6edf3;
             text-decoration: none;
-            margin-left: 25px;
+            margin-left: 22px;
             font-size: 15px;
         }
 
@@ -70,11 +70,11 @@
             color: #58a6ff;
         }
 
-        /* Sections */
+        /* SECTIONS */
 
         section {
             padding: 35px 0;
-            scroll-margin-top: 70px;
+            scroll-margin-top: 75px;
         }
 
         h1,
@@ -91,12 +91,14 @@
             font-size: 28px;
         }
 
+        /* ABOUT */
+
         .about-item {
             margin: 22px 0;
             font-size: 16px;
         }
 
-        /* Social buttons */
+        /* SOCIALS */
 
         .socials {
             margin-top: 20px;
@@ -106,6 +108,7 @@
             display: inline-block;
             padding: 5px 10px;
             margin-right: 5px;
+            margin-bottom: 8px;
             border-radius: 4px;
             color: white;
             text-decoration: none;
@@ -125,11 +128,15 @@
             background: #24292f;
         }
 
+        .repos {
+            background: #8957e5;
+        }
+
         .social-btn:hover {
             opacity: 0.85;
         }
 
-        /* Tech Stack */
+        /* TECH STACK */
 
         .badges {
             display: flex;
@@ -243,22 +250,7 @@
             background: #049fd9;
         }
 
-        /* Stats */
-
-        .stats {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-            margin-top: 20px;
-        }
-
-        .stats img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 6px;
-        }
-
-        /* Projects */
+        /* PROJECTS */
 
         .projects {
             display: grid;
@@ -293,7 +285,22 @@
             text-decoration: underline;
         }
 
-        /* Contact */
+        /* GITHUB STATS */
+
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .stats img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        /* CONTACT */
 
         .contact {
             background: #161b22;
@@ -307,7 +314,11 @@
             text-decoration: none;
         }
 
-        /* Footer */
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* FOOTER */
 
         footer {
             border-top: 1px solid #30363d;
@@ -316,7 +327,7 @@
             color: #8b949e;
         }
 
-        /* Mobile */
+        /* MOBILE */
 
         @media (max-width: 700px) {
 
@@ -326,7 +337,8 @@
             }
 
             nav a {
-                margin: 0 8px;
+                margin: 0 7px;
+                font-size: 14px;
             }
 
             h1 {
@@ -339,6 +351,10 @@
 
             .about-item {
                 font-size: 15px;
+            }
+
+            .stats {
+                flex-direction: column;
             }
         }
 
@@ -358,12 +374,19 @@
     </div>
 
     <div>
+
         <a href="#about">About</a>
+
         <a href="#socials">Socials</a>
+
         <a href="#skills">Skills</a>
+
         <a href="#projects">Projects</a>
+
         <a href="#stats">GitHub</a>
+
         <a href="#contact">Contact</a>
+
     </div>
 
 </nav>
@@ -414,18 +437,16 @@
 
     <div class="socials">
 
-        <!-- Replace YOUR-LINKEDIN-URL with your actual LinkedIn -->
         <a
             class="social-btn linkedin"
-            href="YOUR-LINKEDIN-URL"
+            href="https://www.linkedin.com/in/bhavika-nori-42944a291/"
             target="_blank">
             LinkedIn
         </a>
 
-        <!-- Replace YOUR-EMAIL with your actual email -->
         <a
             class="social-btn email"
-            href="mailto:YOUR-EMAIL">
+            href="mailto:noribhavika@gmail.com">
             ✉ Email
         </a>
 
@@ -434,6 +455,13 @@
             href="https://github.com/Bhavikanori"
             target="_blank">
             GitHub
+        </a>
+
+        <a
+            class="social-btn repos"
+            href="https://github.com/Bhavikanori?tab=repositories"
+            target="_blank">
+            Repositories
         </a>
 
     </div>
@@ -449,47 +477,89 @@
 
     <div class="badges">
 
-        <span class="badge javascript">JS JAVASCRIPT</span>
+        <span class="badge javascript">
+            JS JAVASCRIPT
+        </span>
 
-        <span class="badge python">🐍 PYTHON</span>
+        <span class="badge python">
+            🐍 PYTHON
+        </span>
 
-        <span class="badge html">HTML5</span>
+        <span class="badge html">
+            HTML5
+        </span>
 
-        <span class="badge css">CSS3</span>
+        <span class="badge css">
+            CSS3
+        </span>
 
-        <span class="badge render">▰ RENDER</span>
+        <span class="badge render">
+            ▰ RENDER
+        </span>
 
-        <span class="badge aws">AWS</span>
+        <span class="badge aws">
+            AWS
+        </span>
 
-        <span class="badge netlify">✣ NETLIFY</span>
+        <span class="badge netlify">
+            ✣ NETLIFY
+        </span>
 
-        <span class="badge bootstrap">B BOOTSTRAP</span>
+        <span class="badge bootstrap">
+            B BOOTSTRAP
+        </span>
 
-        <span class="badge flask">◒ FLASK</span>
+        <span class="badge flask">
+            ◒ FLASK
+        </span>
 
-        <span class="badge node">◉ NODE.JS</span>
+        <span class="badge node">
+            ◉ NODE.JS
+        </span>
 
-        <span class="badge express">EXPRESS.JS</span>
+        <span class="badge express">
+            EXPRESS.JS
+        </span>
 
-        <span class="badge gunicorn">G GUNICORN</span>
+        <span class="badge gunicorn">
+            G GUNICORN
+        </span>
 
-        <span class="badge jenkins">⚙ JENKINS</span>
+        <span class="badge jenkins">
+            ⚙ JENKINS
+        </span>
 
-        <span class="badge sqlite">▣ SQLITE</span>
+        <span class="badge sqlite">
+            ▣ SQLITE
+        </span>
 
-        <span class="badge mysql">🐬 MYSQL</span>
+        <span class="badge mysql">
+            🐬 MYSQL
+        </span>
 
-        <span class="badge keras">K KERAS</span>
+        <span class="badge keras">
+            K KERAS
+        </span>
 
-        <span class="badge tensorflow">T TENSORFLOW</span>
+        <span class="badge tensorflow">
+            T TENSORFLOW
+        </span>
 
-        <span class="badge pandas">P PANDAS</span>
+        <span class="badge pandas">
+            P PANDAS
+        </span>
 
-        <span class="badge numpy">N NUMPY</span>
+        <span class="badge numpy">
+            N NUMPY
+        </span>
 
-        <span class="badge github-badge">● GITHUB</span>
+        <span class="badge github-badge">
+            ● GITHUB
+        </span>
 
-        <span class="badge cisco">◉ CISCO</span>
+        <span class="badge cisco">
+            ◉ CISCO
+        </span>
 
     </div>
 
@@ -505,11 +575,13 @@
     <div class="projects">
 
 
-        <!-- PROJECT 1 -->
+        <!-- CYBER THREAT DASHBOARD -->
 
         <div class="project">
 
-            <h3>🛡️ Cyber Threat Intelligence Dashboard</h3>
+            <h3>
+                🛡️ Cyber Threat Intelligence Dashboard
+            </h3>
 
             <p>
                 A SOC-style cybersecurity dashboard for collecting,
@@ -517,25 +589,26 @@
             </p>
 
             <p>
-                <strong>Technologies:</strong>
-                Python, Flask, SQLite, Threat Intelligence APIs,
-                Chart.js
+                <strong>Technologies:</strong><br>
+                Python • Flask • SQLite • Threat Intelligence APIs • Chart.js
             </p>
 
             <a
-                href="https://github.com/Bhavikanori"
+                href="https://github.com/Bhavikanori/Cyber-Threat-Dashboard"
                 target="_blank">
-                🔗 View Project
+                🔗 View Project →
             </a>
 
         </div>
 
 
-        <!-- PROJECT 2 -->
+        <!-- SOC PROJECT -->
 
         <div class="project">
 
-            <h3>🚨 SOC Detection & Response Lab</h3>
+            <h3>
+                🚨 SOC Detection & Response Lab
+            </h3>
 
             <p>
                 Hands-on SOC environment focused on security monitoring,
@@ -543,24 +616,26 @@
             </p>
 
             <p>
-                <strong>Technologies:</strong>
-                Wazuh, Elastic, Sigma, MITRE ATT&CK
+                <strong>Technologies:</strong><br>
+                Wazuh • Elastic • Sigma • MITRE ATT&CK
             </p>
 
             <a
                 href="https://github.com/Bhavikanori"
                 target="_blank">
-                🔗 View Project
+                🔗 View Project →
             </a>
 
         </div>
 
 
-        <!-- PROJECT 3 -->
+        <!-- DFIR PROJECT -->
 
         <div class="project">
 
-            <h3>🔎 DFIR Investigation Lab</h3>
+            <h3>
+                🔎 DFIR Investigation Lab
+            </h3>
 
             <p>
                 Digital forensics investigation project focused on
@@ -569,14 +644,14 @@
             </p>
 
             <p>
-                <strong>Technologies:</strong>
-                Plaso, DFIR, Timeline Analysis
+                <strong>Technologies:</strong><br>
+                Plaso • DFIR • Timeline Analysis
             </p>
 
             <a
                 href="https://github.com/Bhavikanori"
                 target="_blank">
-                🔗 View Project
+                🔗 View Project →
             </a>
 
         </div>
@@ -628,16 +703,16 @@
         <p>
             💼 LinkedIn:
             <a
-                href="YOUR-LINKEDIN-URL"
+                href="https://www.linkedin.com/in/bhavika-nori-42944a291/"
                 target="_blank">
-                My LinkedIn
+                Bhavika Nori
             </a>
         </p>
 
         <p>
             📧 Email:
-            <a href="mailto:YOUR-EMAIL">
-                YOUR-EMAIL
+            <a href="mailto:noribhavika@gmail.com">
+                noribhavika@gmail.com
             </a>
         </p>
 
