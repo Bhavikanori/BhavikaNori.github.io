@@ -1,466 +1,644 @@
 <!DOCTYPE html>
-
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Bhavika Nori | Cybersecurity Portfolio</title>
 
-<title>Bhavika Nori | Cybersecurity Portfolio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-<style>
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+        html {
+            scroll-behavior: smooth;
+        }
 
-    html {
-        scroll-behavior: smooth;
-    }
+        body {
+            margin: 0;
+            background: #0d1117;
+            color: #e6edf3;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                         Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+        }
 
-    body {
-        font-family: Arial, sans-serif;
-        background: #0b1120;
-        color: #e5e7eb;
-        line-height: 1.6;
-    }
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 0 60px;
+        }
 
-    nav {
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        background: #111827;
-        padding: 18px 8%;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        border-bottom: 1px solid #1f2937;
-    }
+        /* Navigation */
 
-    nav h2 {
-        color: #38bdf8;
-    }
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
 
-    nav a {
-        color: #e5e7eb;
-        text-decoration: none;
-        margin-left: 25px;
-    }
+            background: rgba(13, 17, 23, 0.95);
+            border-bottom: 1px solid #30363d;
 
-    nav a:hover {
-        color: #38bdf8;
-    }
+            padding: 15px 5%;
 
-    .hero {
-        min-height: 90vh;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-        padding: 40px 20px;
-    }
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
 
-    .hero h1 {
-        font-size: 55px;
-        margin-bottom: 15px;
-    }
+        nav .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #e6edf3;
+        }
 
-    .hero h1 span {
-        color: #38bdf8;
-    }
+        nav .logo span {
+            color: #58a6ff;
+        }
 
-    .hero h3 {
-        color: #94a3b8;
-        font-size: 24px;
-        margin-bottom: 20px;
-    }
+        nav a {
+            color: #e6edf3;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+        }
 
-    .hero p {
-        max-width: 650px;
-        margin: auto;
-        color: #cbd5e1;
-    }
+        nav a:hover {
+            color: #58a6ff;
+        }
 
-    .buttons {
-        margin-top: 30px;
-    }
+        /* Sections */
 
-    .btn {
-        display: inline-block;
-        padding: 12px 22px;
-        margin: 8px;
-        border-radius: 8px;
-        text-decoration: none;
-        border: 1px solid #38bdf8;
-        color: #38bdf8;
-    }
+        section {
+            padding: 35px 0;
+            scroll-margin-top: 70px;
+        }
 
-    .btn:hover {
-        background: #38bdf8;
-        color: #0b1120;
-    }
+        h1,
+        h2 {
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 10px;
+        }
 
-    section {
-        padding: 80px 8%;
-        scroll-margin-top: 80px;
-    }
+        h1 {
+            font-size: 32px;
+        }
 
-    section h2 {
-        text-align: center;
-        color: #38bdf8;
-        margin-bottom: 40px;
-        font-size: 32px;
-    }
+        h2 {
+            font-size: 28px;
+        }
 
-    .about {
-        max-width: 850px;
-        margin: auto;
-        text-align: center;
-        color: #cbd5e1;
-    }
+        .about-item {
+            margin: 22px 0;
+            font-size: 16px;
+        }
 
-    .skills {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-        gap: 20px;
-        max-width: 1000px;
-        margin: auto;
-    }
+        /* Social buttons */
 
-    .card {
-        background: #111827;
-        border: 1px solid #1f2937;
-        padding: 25px;
-        border-radius: 12px;
-    }
+        .socials {
+            margin-top: 20px;
+        }
 
-    .card h3 {
-        color: #38bdf8;
-        margin-bottom: 12px;
-    }
+        .social-btn {
+            display: inline-block;
+            padding: 5px 10px;
+            margin-right: 5px;
+            border-radius: 4px;
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+        }
 
-    .projects {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 25px;
-        max-width: 1100px;
-        margin: auto;
-    }
+        .linkedin {
+            background: #0969da;
+        }
 
-    .project {
-        background: #111827;
-        padding: 25px;
-        border-radius: 12px;
-        border: 1px solid #1f2937;
-    }
+        .email {
+            background: #d9534f;
+        }
 
-    .project h3 {
-        color: #38bdf8;
-        margin-bottom: 12px;
-    }
+        .github {
+            background: #24292f;
+        }
 
-    .project a {
-        display: inline-block;
-        margin-top: 15px;
-        color: #38bdf8;
-        text-decoration: none;
-    }
+        .social-btn:hover {
+            opacity: 0.85;
+        }
 
-    .contact {
-        text-align: center;
-    }
+        /* Tech Stack */
 
-    .contact a {
-        color: #38bdf8;
-        text-decoration: none;
-    }
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-top: 20px;
+        }
 
-    footer {
-        text-align: center;
-        padding: 25px;
-        background: #111827;
-        color: #94a3b8;
-        border-top: 1px solid #1f2937;
-    }
-</style>
-```
+        .badge {
+            display: inline-flex;
+            align-items: center;
 
+            padding: 6px 12px;
+
+            font-size: 13px;
+            font-weight: bold;
+
+            border-radius: 3px;
+
+            color: white;
+            text-decoration: none;
+
+            letter-spacing: 0.5px;
+        }
+
+        .javascript {
+            background: #f1e05a;
+            color: #222;
+        }
+
+        .python {
+            background: #3776ab;
+        }
+
+        .html {
+            background: #e34c26;
+        }
+
+        .css {
+            background: #1572b6;
+        }
+
+        .render {
+            background: #46e3b7;
+            color: #111;
+        }
+
+        .aws {
+            background: #ff9900;
+            color: #111;
+        }
+
+        .netlify {
+            background: #00c7b7;
+            color: #111;
+        }
+
+        .bootstrap {
+            background: #7952b3;
+        }
+
+        .flask {
+            background: #333333;
+        }
+
+        .node {
+            background: #6da55f;
+        }
+
+        .express {
+            background: #3f4b52;
+        }
+
+        .gunicorn {
+            background: #499b0b;
+        }
+
+        .jenkins {
+            background: #d24939;
+        }
+
+        .sqlite {
+            background: #4f7cac;
+        }
+
+        .mysql {
+            background: #4479a1;
+        }
+
+        .keras {
+            background: #d00000;
+        }
+
+        .tensorflow {
+            background: #ff6f00;
+        }
+
+        .pandas {
+            background: #130754;
+        }
+
+        .numpy {
+            background: #013243;
+        }
+
+        .github-badge {
+            background: #24292f;
+        }
+
+        .cisco {
+            background: #049fd9;
+        }
+
+        /* Stats */
+
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .stats img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        /* Projects */
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .project {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 22px;
+        }
+
+        .project h3 {
+            color: #58a6ff;
+            margin-top: 0;
+        }
+
+        .project p {
+            color: #8b949e;
+        }
+
+        .project a {
+            color: #58a6ff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .project a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact */
+
+        .contact {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 25px;
+        }
+
+        .contact a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+
+        /* Footer */
+
+        footer {
+            border-top: 1px solid #30363d;
+            text-align: center;
+            padding: 25px;
+            color: #8b949e;
+        }
+
+        /* Mobile */
+
+        @media (max-width: 700px) {
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            h1 {
+                font-size: 27px;
+            }
+
+            h2 {
+                font-size: 24px;
+            }
+
+            .about-item {
+                font-size: 15px;
+            }
+        }
+
+    </style>
 </head>
+
 
 <body>
 
-```
-<!-- NAVIGATION -->
+
+<!-- ================= NAVIGATION ================= -->
 
 <nav>
 
-    <h2>Bhavika Nori</h2>
+    <div class="logo">
+        Bhavika<span>Nori</span>
+    </div>
 
     <div>
-
         <a href="#about">About</a>
-
+        <a href="#socials">Socials</a>
         <a href="#skills">Skills</a>
-
         <a href="#projects">Projects</a>
-
+        <a href="#stats">GitHub</a>
         <a href="#contact">Contact</a>
-
     </div>
 
 </nav>
 
 
-<!-- HOME -->
-
-<section class="hero">
-
-    <div>
-
-        <h1>
-            Hi, I'm <span>Bhavika</span> 👋
-        </h1>
-
-        <h3>
-            Aspiring SOC Analyst | Blue Team & DFIR Enthusiast
-        </h3>
-
-        <p>
-            B.Tech student passionate about cybersecurity,
-            threat detection, SOC operations, incident response,
-            threat intelligence and digital forensics.
-        </p>
-
-        <div class="buttons">
-
-            <a class="btn" href="#projects">
-                View Projects
-            </a>
-
-            <a class="btn"
-               href="https://github.com/Bhavikanori"
-               target="_blank">
-                GitHub
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
+<div class="container">
 
 
-<!-- ABOUT -->
+<!-- ================= ABOUT ME ================= -->
 
 <section id="about">
 
-    <h2>🛡️ About Me</h2>
+    <h1>💫 About Me:</h1>
 
-    <div class="about">
+    <div class="about-item">
+        🔭 I'm currently working on SOC Detection & Response and DFIR projects
+    </div>
 
-        <p>
-            I'm currently working on SOC Detection & Response
-            and DFIR projects.
-        </p>
+    <div class="about-item">
+        👯 I'm looking to collaborate on Cybersecurity and SOC-related projects
+    </div>
 
-        <br>
+    <div class="about-item">
+        🤝 I'm looking for help with improving my SOC Analyst and Blue Team skills
+    </div>
 
-        <p>
-            I'm learning SOC Operations, Threat Detection,
-            Incident Response, Threat Intelligence and
-            Digital Forensics.
-        </p>
+    <div class="about-item">
+        🌱 I'm currently learning SOC Operations, Threat Detection,
+        Incident Response and Digital Forensics
+    </div>
 
-        <br>
+    <div class="about-item">
+        💬 Ask me about Python, Flask, Cybersecurity projects and Threat Intelligence
+    </div>
 
-        <p>
-            My goal is to begin my career as a SOC Analyst
-            and later specialize in Digital Forensics and
-            Incident Response.
-        </p>
+    <div class="about-item">
+        ⚡ Fun fact: I enjoy learning cybersecurity by building hands-on projects
+    </div>
 
-        <br>
+</section>
 
-        <p>
-            ⚡ I enjoy learning cybersecurity by building
-            hands-on projects.
-        </p>
+
+<!-- ================= SOCIALS ================= -->
+
+<section id="socials">
+
+    <h2>🌐 Socials:</h2>
+
+    <div class="socials">
+
+        <!-- Replace YOUR-LINKEDIN-URL with your actual LinkedIn -->
+        <a
+            class="social-btn linkedin"
+            href="YOUR-LINKEDIN-URL"
+            target="_blank">
+            LinkedIn
+        </a>
+
+        <!-- Replace YOUR-EMAIL with your actual email -->
+        <a
+            class="social-btn email"
+            href="mailto:YOUR-EMAIL">
+            ✉ Email
+        </a>
+
+        <a
+            class="social-btn github"
+            href="https://github.com/Bhavikanori"
+            target="_blank">
+            GitHub
+        </a>
 
     </div>
 
 </section>
 
 
-<!-- SKILLS -->
+<!-- ================= TECH STACK ================= -->
 
 <section id="skills">
 
-    <h2>💻 Tech Stack</h2>
+    <h2>💻 Tech Stack:</h2>
 
-    <div class="skills">
+    <div class="badges">
 
-        <div class="card">
+        <span class="badge javascript">JS JAVASCRIPT</span>
 
-            <h3>🛡️ Cybersecurity</h3>
+        <span class="badge python">🐍 PYTHON</span>
 
-            <p>
-                SOC Operations<br>
-                Threat Detection<br>
-                Incident Response<br>
-                Threat Intelligence<br>
-                IOC Analysis<br>
-                Log Analysis
-            </p>
+        <span class="badge html">HTML5</span>
 
-        </div>
+        <span class="badge css">CSS3</span>
 
+        <span class="badge render">▰ RENDER</span>
 
-        <div class="card">
+        <span class="badge aws">AWS</span>
 
-            <h3>🔎 Security Tools</h3>
+        <span class="badge netlify">✣ NETLIFY</span>
 
-            <p>
-                Wazuh<br>
-                Elastic<br>
-                Sigma<br>
-                Plaso<br>
-                MITRE ATT&CK
-            </p>
+        <span class="badge bootstrap">B BOOTSTRAP</span>
 
-        </div>
+        <span class="badge flask">◒ FLASK</span>
 
+        <span class="badge node">◉ NODE.JS</span>
 
-        <div class="card">
+        <span class="badge express">EXPRESS.JS</span>
 
-            <h3>🐍 Programming</h3>
+        <span class="badge gunicorn">G GUNICORN</span>
 
-            <p>
-                Python<br>
-                SQL<br>
-                Bash
-            </p>
+        <span class="badge jenkins">⚙ JENKINS</span>
 
-        </div>
+        <span class="badge sqlite">▣ SQLITE</span>
 
+        <span class="badge mysql">🐬 MYSQL</span>
 
-        <div class="card">
+        <span class="badge keras">K KERAS</span>
 
-            <h3>🌐 Development</h3>
+        <span class="badge tensorflow">T TENSORFLOW</span>
 
-            <p>
-                Flask<br>
-                HTML<br>
-                CSS<br>
-                REST APIs
-            </p>
+        <span class="badge pandas">P PANDAS</span>
 
-        </div>
+        <span class="badge numpy">N NUMPY</span>
+
+        <span class="badge github-badge">● GITHUB</span>
+
+        <span class="badge cisco">◉ CISCO</span>
 
     </div>
 
 </section>
 
 
-<!-- PROJECTS -->
+<!-- ================= PROJECTS ================= -->
 
 <section id="projects">
 
-    <h2>🚀 Projects</h2>
+    <h2>🚀 Projects:</h2>
 
     <div class="projects">
 
 
+        <!-- PROJECT 1 -->
+
         <div class="project">
 
-            <h3>
-                🛡️ Cyber Threat Intelligence Dashboard
-            </h3>
+            <h3>🛡️ Cyber Threat Intelligence Dashboard</h3>
 
             <p>
-                SOC-style dashboard for collecting,
-                processing and monitoring Indicators
-                of Compromise from threat intelligence
-                sources.
+                A SOC-style cybersecurity dashboard for collecting,
+                processing and monitoring Indicators of Compromise (IOCs).
+            </p>
+
+            <p>
+                <strong>Technologies:</strong>
+                Python, Flask, SQLite, Threat Intelligence APIs,
+                Chart.js
             </p>
 
             <a
                 href="https://github.com/Bhavikanori"
                 target="_blank">
-                View GitHub Profile →
+                🔗 View Project
             </a>
 
         </div>
 
 
+        <!-- PROJECT 2 -->
+
         <div class="project">
 
-            <h3>
-                🚨 SOC Detection & Response Lab
-            </h3>
+            <h3>🚨 SOC Detection & Response Lab</h3>
 
             <p>
-                Hands-on SOC environment focused on
-                security monitoring, log analysis,
-                detection rules and incident investigation.
+                Hands-on SOC environment focused on security monitoring,
+                log analysis, threat detection and incident response.
+            </p>
+
+            <p>
+                <strong>Technologies:</strong>
+                Wazuh, Elastic, Sigma, MITRE ATT&CK
             </p>
 
             <a
                 href="https://github.com/Bhavikanori"
                 target="_blank">
-                View GitHub Profile →
+                🔗 View Project
             </a>
 
         </div>
 
 
+        <!-- PROJECT 3 -->
+
         <div class="project">
 
-            <h3>
-                🔎 DFIR Investigation Lab
-            </h3>
+            <h3>🔎 DFIR Investigation Lab</h3>
 
             <p>
-                Digital forensics investigation environment
-                focused on forensic artifacts, timeline
-                analysis and incident reconstruction.
+                Digital forensics investigation project focused on
+                forensic artifacts, timeline analysis and
+                incident reconstruction.
+            </p>
+
+            <p>
+                <strong>Technologies:</strong>
+                Plaso, DFIR, Timeline Analysis
             </p>
 
             <a
                 href="https://github.com/Bhavikanori"
                 target="_blank">
-                View GitHub Profile →
+                🔗 View Project
             </a>
 
         </div>
+
 
     </div>
 
 </section>
 
 
-<!-- CONTACT -->
+<!-- ================= GITHUB STATS ================= -->
+
+<section id="stats">
+
+    <h2>📊 GitHub Stats:</h2>
+
+    <div class="stats">
+
+        <img
+            src="https://github-readme-stats.vercel.app/api?username=Bhavikanori&show_icons=true&theme=github_dark"
+            alt="Bhavika GitHub Stats">
+
+        <img
+            src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavikanori&layout=compact&theme=github_dark"
+            alt="Top Languages">
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
 
 <section id="contact">
 
-    <h2>📬 Contact</h2>
+    <h2>📬 Contact Me</h2>
 
     <div class="contact">
 
         <p>
-            GitHub:
+            👩‍💻 GitHub:
             <a
                 href="https://github.com/Bhavikanori"
                 target="_blank">
-                BhavikaNori
+                github.com/Bhavikanori
             </a>
         </p>
 
-        <br>
+        <p>
+            💼 LinkedIn:
+            <a
+                href="YOUR-LINKEDIN-URL"
+                target="_blank">
+                My LinkedIn
+            </a>
+        </p>
 
         <p>
-            Open to cybersecurity opportunities,
-            collaborations and learning opportunities.
+            📧 Email:
+            <a href="mailto:YOUR-EMAIL">
+                YOUR-EMAIL
+            </a>
         </p>
 
     </div>
@@ -468,14 +646,18 @@
 </section>
 
 
-<!-- FOOTER -->
+</div>
+
+
+<!-- ================= FOOTER ================= -->
 
 <footer>
 
     © 2026 Bhavika Nori | Cybersecurity Portfolio
 
 </footer>
-```
+
 
 </body>
+
 </html>
